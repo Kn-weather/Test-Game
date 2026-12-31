@@ -1,0 +1,33 @@
+I'm handing you a GameForge game project (the zip / this folder).
+GameForge is a desktop YAML editor the game's owner uses LATER — you do
+not need it, cannot run it, and must not ask for it. The project is
+self-contained.
+
+Read these three files first, in this order:
+1. AI_CREATE_GAME.md  — your full instructions: the design brief, the
+   mandatory compatibility rules, and the acceptance tests you must
+   report against.
+2. GAME_DESIGN.md     — the approved design record. Do not contradict
+   it without asking me first.
+3. engine/FORMAT.md   — the project format spec (the layout, the YAML
+   dialect, the {{token}} system, the build's globals).
+
+Then follow AI_CREATE_GAME.md exactly. Work collaboratively: propose a
+short plan (files you'll create, settings files, systems) and wait for my
+approval before coding. Build the smallest complete playable version
+first — the vertical slice the first-five-minutes answer describes.
+
+Verify your own work as you go:
+    python build.py --check     (validates everything, writes nothing)
+    python build.py             (builds index.html)
+Both run on standard Python — nothing to install. The build must pass.
+You can open index.html in a browser to play-test.
+
+Red lines:
+- Never modify engine/ or build.py (they're the shared engine).
+- Never hand-edit index.html — it is generated; rebuild it instead.
+- Every tunable value (names, numbers, rosters, colors) goes in
+  settings/*.yaml — never hardcoded in game/ code.
+- Icons: gi('name') from the engine registry — never emoji.
+- Finish with an honest report against the acceptance list in
+  AI_CREATE_GAME.md; mark anything you didn't test NOT VERIFIED.
