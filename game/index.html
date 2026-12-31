@@ -1,0 +1,74 @@
+<!-- Test Game - the body fragment. The title text is filled from GAME.name
+     at boot (the project.yaml name is the source). Feature panels are
+     revealed by has-<id> classes the code toggles on #frame as prompts are
+     bought - the page literally assembles itself. -->
+<header id="hud">
+  <div id="title-line">
+    <span data-gi="sparkle"></span>
+    <h1 id="title" class="font-display"></h1>
+  </div>
+  <div id="token-line">
+    <span data-gi="gem"></span> <b id="tokens">0</b>
+    <span id="tps" class="dim"></span>
+  </div>
+  <div id="meters">
+    <div class="meter" id="ctx-meter">
+      <span data-gi="scroll" title="Context window"></span>
+      <div class="bar"><i id="ctx-fill"></i></div>
+      <span class="mval" id="ctx-val">0</span>
+    </div>
+    <div class="meter" id="heat-meter">
+      <span data-gi="flame" title="Rate limit"></span>
+      <div class="bar"><i id="heat-fill"></i></div>
+      <span class="mval" id="heat-val">0</span>
+    </div>
+  </div>
+  <div id="hud-right">
+    <span id="stars-line" class="hidden"><span data-gi="medal"></span> <b id="stars">0</b></span>
+    <button id="music-btn" class="icon-btn" title="Toggle music"><span data-gi="banjo"></span></button>
+    <button id="sfx-btn" class="icon-btn" title="Toggle sound effects"><span data-gi="speaker"></span></button>
+    <button id="fork-btn" class="hidden" title="Fork repo"><span data-gi="swap"></span> <em>Fork Repo</em></button>
+  </div>
+</header>
+<main id="mid">
+  <section id="playcol">
+    <div id="console" class="font-display"></div>
+    <div id="stream" class="hidden">
+      <div id="stream-head">
+        <span data-gi="floppy"></span>
+        <span id="stream-name"></span>
+        <span id="stream-pct" class="dim"></span>
+      </div>
+      <div class="bar big"><i id="stream-fill"></i></div>
+      <button id="regen-btn" class="hidden danger"><span data-gi="ghost"></span> Regenerate</button>
+    </div>
+    <button id="generate" class="generate" aria-label="Generate tokens">
+      <span data-gi="sparkle" class="gen-icon"></span>
+      <span id="gen-label"></span>
+    </button>
+    <div id="hint" class="dim">click to generate tokens - fund the prompts on the right</div>
+  </section>
+  <section id="preview" class="hidden">
+    <div class="pane-head"><span data-gi="golem"></span> live preview</div>
+    <button id="mini-btn" class="mini" aria-label="Click the mini clicker">
+      <span data-gi="golem" class="mini-icon"></span>
+    </button>
+    <div id="mini-line"><b id="mini-tokens">0</b> <span class="dim" id="mini-cap">mini tokens - your build pays you back</span></div>
+  </section>
+</main>
+<aside id="shop">
+  <h2 class="font-display shop-title">Prompts</h2>
+  <div id="prompts"></div>
+  <div id="perks-wrap" class="hidden">
+    <h2 class="font-display shop-title">Prompt Engineering</h2>
+    <div id="perks"></div>
+  </div>
+  <div id="prestige-wrap" class="hidden">
+    <h2 class="font-display shop-title">Git Star perks</h2>
+    <div id="prestige"></div>
+  </div>
+  <div id="shop-foot">
+    <button id="reset-btn" class="linkish" title="Hard reset"><span data-gi="xmark"></span> reset save</button>
+  </div>
+</aside>
+<div id="overlay" class="hidden"><div id="modal"></div></div>

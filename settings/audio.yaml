@@ -1,0 +1,43 @@
+# The audio manifest - the GameForge Assets-page format. Every file must
+# exist at exactly this size and really decode as WAV (the build checks).
+audio:
+  cue_click:
+    file: 'assets_src/audio/cue_click.wav'
+    size: 3130
+    format: 'wav'
+    channel: 'sfx'
+  cue_buy:
+    file: 'assets_src/audio/cue_buy.wav'
+    size: 6218
+    format: 'wav'
+    channel: 'sfx'
+  cue_unlock:
+    file: 'assets_src/audio/cue_unlock.wav'
+    size: 13274
+    format: 'wav'
+    channel: 'sfx'
+  cue_hall:
+    file: 'assets_src/audio/cue_hall.wav'
+    size: 18566
+    format: 'wav'
+    channel: 'sfx'
+  cue_regen:
+    file: 'assets_src/audio/cue_regen.wav'
+    size: 5336
+    format: 'wav'
+    channel: 'sfx'
+  cue_rate:
+    file: 'assets_src/audio/cue_rate.wav'
+    size: 13274
+    format: 'wav'
+    channel: 'sfx'
+  cue_victory:
+    file: 'assets_src/audio/cue_victory.wav'
+    size: 44144
+    format: 'wav'
+    channel: 'sfx'
+  music_loop:
+    file: 'assets_src/audio/music_loop.wav'
+    size: 176444
+    format: 'wav'
+    channel: 'music'

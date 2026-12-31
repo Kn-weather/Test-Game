@@ -1,0 +1,8 @@
+# GameForge project file — created by the New Game wizard.
+# The format is specified in engine/FORMAT.md (the GameForge project format).
+name: 'Test Game'
+version: 'v0.1.0'
+settings: 'settings'
+build_command: 'python build.py'
+build_folder: '.'
+play_file: 'index.html'

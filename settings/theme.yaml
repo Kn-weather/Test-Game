@@ -1,0 +1,24 @@
+# The theme - colors and fonts. The engine base styles read the standard
+# colors/fonts keys; raw.* are this game's own: the ugly 1998 look the page
+# STARTS in (the basic_css prompt swaps it for the IDE theme below).
+colors:
+  page_bg: '#0e1116'
+  ink: '#161b22'
+  body_text: '#c9d1d9'
+  accent: '#3de29d'
+  accent_soft: '#1f6f57'
+  danger: '#f2506e'
+  ok: '#3fb950'
+raw:
+  page_bg: '#ffffff'
+  ink: '#d8d8d8'
+  body_text: '#000000'
+  link: '#0000cc'
+  button_face: '#c0c0c0'
+  button_border: '#808080'
+  button_text: '#000000'
+fonts:
+  display: 'Consolas'
+  body: 'Verdana'
+  raw_display: 'Times New Roman'
+  raw_body: 'Courier New'

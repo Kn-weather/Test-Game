@@ -1,0 +1,40 @@
+# The balance - every number the game tunes. The engine resolves
+# {{balance.click.base}} at build; code reads DATA.balance at runtime.
+click:
+  base: 1
+  crit_chance: 0.05
+  crit_mult: 5
+heat:
+  per_click: 3.5
+  decay: 9
+  max: 100
+  cooldown: 5
+context:
+  cap: 100
+  decay: 0.6
+  spike_at: 0.85
+  spike_mult: 3
+stream:
+  base_seconds: 8
+hallucination:
+  base_rate: 0.05
+  stall_pct: 0.2
+  reviewer_delay: 3
+automation:
+  tab_clicks_per_sec: 1
+  agent_tokens_per_sec: 2
+mini:
+  click_tokens: 1
+  victory_seconds: 10
+offline:
+  efficiency: 0.5
+  cap_hours: 2
+  min_seconds: 60
+prestige:
+  star_divisor: 1000
+  star_exp: 0.6
+  min_tokens: 500
+autosave:
+  seconds: 10
+economy:
+  start_tokens: 0

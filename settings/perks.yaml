@@ -1,0 +1,43 @@
+# The perks - repeatable Prompt Engineering upgrades, unlocked by the
+# refactor prompt. cost = base_cost x growth^level; value = what each level
+# adds. IDs are permanent save keys.
+few_shot:
+  name: 'Few-Shot Examples'
+  icon: 'lightning'
+  desc: 'Show the model examples. +2% crit chance per level.'
+  value: 0.02
+  base_cost: 60
+  growth: 1.3
+  max: 10
+system_prompt_lock:
+  name: 'System Prompt Lock'
+  icon: 'shield'
+  desc: 'Stay on task. Hallucinations -8% per level.'
+  value: 0.08
+  base_cost: 90
+  growth: 1.35
+  max: 8
+chain_of_thought:
+  name: 'Chain-of-Thought'
+  icon: 'snowflake'
+  desc: 'Think step by step. +10% stream speed per level.'
+  value: 0.1
+  base_cost: 110
+  growth: 1.35
+  max: 8
+extend_context:
+  name: 'Extend Context Window'
+  icon: 'bank'
+  desc: 'Bigger memory. +40 context cap per level.'
+  value: 40
+  base_cost: 100
+  growth: 1.4
+  max: 6
+mini_upgrade:
+  name: 'Upgrade Mini-Clicker'
+  icon: 'muscle'
+  desc: 'Your build pays out more. +1 token per level.'
+  value: 1
+  base_cost: 80
+  growth: 1.3
+  max: 10

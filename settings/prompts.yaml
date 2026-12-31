@@ -1,0 +1,115 @@
+# The prompts - the game's one-shot feature unlocks. Buying one streams
+# it (progress bar + word fragments into the log); while streaming a
+# hallucination can stall it until Regenerate is clicked. cost is tokens,
+# seconds is stream time at base speed, context is how much context window
+# the run eats, hall is a hallucination-rate multiplier for that run.
+basic_css:
+  name: 'add basic css so it stops looking like 1998'
+  icon: 'wand'
+  desc: 'One stylesheet. Dark mode, real buttons, dignity.'
+  cost: 15
+  seconds: 6
+  context: 8
+  hall: 1
+  script: ['<style>', 'body {', 'background: #0e1116;', 'color: #c9d1d9;', 'font: Verdana;', '}', '/* lol */', '</style>']
+  flavor: 'css applied - goodbye 1998'
+sound_fx:
+  name: 'wire up sound effects'
+  icon: 'speaker'
+  desc: 'Clicks that click. Buys that chime.'
+  cost: 30
+  seconds: 7
+  context: 10
+  hall: 1
+  script: ['import audio', 'ctx = AudioContext()', 'cue = decode(click)', 'on click: play(cue)', 'gain .8', 'export default Sfx']
+  flavor: 'audio bus online - it clicks now'
+floating_numbers:
+  name: 'add floating damage numbers'
+  icon: 'chart'
+  desc: 'Every token gain floats up in green. Juicy.'
+  cost: 45
+  seconds: 8
+  context: 12
+  hall: 1
+  script: ['function float(text, x, y)', '  div = spawn()', '  div.animate(rise)', '  crit ? big : small', 'end']
+  flavor: 'numbers float - the juice is real'
+tab_autocomplete:
+  name: 'implement tab autocomplete'
+  icon: 'gears'
+  desc: 'The model finishes your clicks. 1 click per second.'
+  cost: 80
+  seconds: 8
+  context: 12
+  hall: 1.2
+  script: ['on keydown TAB:', '  predict_next_token()', '  accept(cached)', '  queue.push(click)', 'setInterval(tick, 1000)', 'deploy']
+  flavor: 'autocomplete running - it clicks for you'
+particles:
+  name: 'juice it with particles'
+  icon: 'sunbeams'
+  desc: 'Neon sparks fly off every click. Pure dopamine.'
+  cost: 130
+  seconds: 8
+  context: 12
+  hall: 1.2
+  script: ['for i in range(12):', '  p = Particle(neon)', '  p.velocity = random', '  p.fade = 0.6s', 'burst(on: click)']
+  flavor: 'particle emitter hot - sparks fly'
+mini_clicker:
+  name: 'build the actual clicker game'
+  icon: 'golem'
+  desc: 'A live preview pane appears. You are literally in it.'
+  cost: 220
+  seconds: 10
+  context: 14
+  hall: 1.3
+  script: ['class Clicker {', '  state = tokens', '  onClick: tokens += 1', '  render(bank)', '}', 'mount(#preview)', 'it is alive']
+  flavor: 'preview pane online - your mini-clicker exists'
+background_music:
+  name: 'add background music'
+  icon: 'banjo'
+  desc: 'A suspiciously lo-fi loop. It never ends.'
+  cost: 300
+  seconds: 8
+  context: 12
+  hall: 1.2
+  script: ['const loop = synth(8s)', 'loop.bpm = 60', 'vinyl = noise(0.012)', 'master.gain = 0.5', 'loop.start()']
+  flavor: 'music looping - lo-fi ai beats'
+background_agent:
+  name: 'spawn a background agent'
+  icon: 'dragon'
+  desc: 'It works while you click elsewhere. 2 tokens per second.'
+  cost: 350
+  seconds: 10
+  context: 14
+  hall: 1.3
+  script: ['agent = Agent(bg: true)', 'agent.prompts = queue', 'while true:', '  tokens += 2', 'agent.detach()']
+  flavor: 'agent detached - it mines while you play'
+diff_reviewer:
+  name: 'hire the diff reviewer'
+  icon: 'copy'
+  desc: 'Auto-regenerates hallucinations after a beat.'
+  cost: 400
+  seconds: 9
+  context: 14
+  hall: 1.3
+  script: ['reviewer.on(diff):', '  if hallucinated:', '    auto_regenerate()', '    log(fix)', 'approve()']
+  flavor: 'reviewer watching - glitches get patched'
+refactor:
+  name: 'refactor everything for perks'
+  icon: 'anvil'
+  desc: 'Unlocks the Prompt Engineering perk shop.'
+  cost: 550
+  seconds: 12
+  context: 16
+  hall: 1.5
+  script: ['npm i engine', 'move legacy/* to src/', 'extract hooks', 'enable perk_shop', 'tests: 0 failures*']
+  flavor: 'refactor merged - perk shop unlocked'
+ship_it:
+  name: 'ship the clicker game to production'
+  icon: 'upload'
+  desc: 'Deploy your build. Then play it. Then fork it.'
+  cost: 1500
+  seconds: 14
+  context: 20
+  hall: 1.6
+  script: ['build --release', 'run victory_tests', 'deploy(prod)', 'monitor(green)', 'ship it', 'confetti(tons)']
+  flavor: 'deployed - take the victory test'

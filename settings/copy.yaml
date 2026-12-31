@@ -1,0 +1,29 @@
+# The copy - every word the game streams or speaks. No emoji ever;
+# icons come from the engine registry. {v} {n} {s} {t} are filled in code.
+fragments:
+  words: ['const', 'let', 'await', 'async', '=>', 'return', 'yield*', '0x1F', 'null', 'undefined', 'for(;;)', 'typeof', 'this.', 'new', 'delete', 'throw', 'try', 'catch', 'if', 'else', '&&', '||', '===', '!==', '...', '[]', '{}', 'fn()', 'import', 'export', 'default']
+hallucinations:
+  glitches: ['function banana(pie) {', 'import antigravity', 'the cake is a lie()', 'while (true) sleep()', 'undefined is not a function', 'sudo make me a sandwich', '}) ; ;; }', 'TODO: fix everything', 'SELECT * FROM vibes', 'it works on my machine']
+log:
+  boot_lines: ['booting raw html...', 'no css detected (it is 1998 in here)', 'one button. one dream.']
+  busy: 'the model is busy - one prompt at a time'
+  context_full: 'context window full - wait for decay or extend it'
+  rate_limited: 'RATE LIMITED - cooling down'
+  regenerated: 'hallucination regenerated - stream resumed'
+  auto_regen: 'diff reviewer caught it - auto-regenerated'
+  forked: 'repo forked - fresh 1998 html, stars kept'
+victory:
+  title: 'Shipped to production'
+  sub: 'Victory test: click your build for {s} seconds.'
+  result: 'Your build survived {n} clicks. Best: {b}.'
+  fork_line: 'Fork the repo for {n} Git Stars?'
+offline:
+  title: 'While you were away'
+  body: 'The wolfpack banked {n} tokens ({t} offline, {p} efficiency).'
+  ok: 'back to work'
+misc:
+  generate_label: 'Generate'
+  token_word: 'Token'
+  tokens_word: 'Tokens'
+  done: 'done'
+  owned: 'in the build'

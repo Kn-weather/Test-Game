@@ -1,0 +1,42 @@
+# The Git Star perks - permanent across forked repos. Bought with stars
+# earned by forking (cost in stars = base_cost x growth^level).
+star_boost:
+  name: 'Star Power'
+  icon: 'money'
+  desc: 'All token gains +20% per level. Forever.'
+  value: 0.2
+  base_cost: 1
+  growth: 1.6
+  max: 10
+head_start:
+  name: 'Head Start'
+  icon: 'present'
+  desc: 'Begin each forked repo with +150 tokens per level.'
+  value: 150
+  base_cost: 1
+  growth: 1.5
+  max: 10
+turbo_stream:
+  name: 'Turbo Tokens'
+  icon: 'stopwatch'
+  desc: 'Prompts stream +15% faster per level.'
+  value: 0.15
+  base_cost: 1
+  growth: 1.55
+  max: 6
+calm_model:
+  name: 'Calm Model'
+  icon: 'herb'
+  desc: 'Rate-limit heat per click -10% per level.'
+  value: 0.1
+  base_cost: 1
+  growth: 1.5
+  max: 6
+offline_team:
+  name: 'Offline Wolfpack'
+  icon: 'wolf'
+  desc: 'Offline earnings +15% per level.'
+  value: 0.15
+  base_cost: 1
+  growth: 1.5
+  max: 4
